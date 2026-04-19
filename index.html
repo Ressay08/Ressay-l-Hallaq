@@ -1,0 +1,376 @@
+<!DOCTYPE
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ressay l Hallaq</title>
+     <link rel="icon" type="image/png" href="Gemini_Generated_Image_ulf2vfulf2vfulf2.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: '#004225',
+                        'emerald-dark': '#00261A',
+                        gold: '#D4AF37',
+                        cream: '#F5F5DC',
+                    },
+                    backgroundImage: {
+                        'zellij': 'radial-gradient(circle at 25% 25%, #D4AF37 2px, transparent 2px), radial-gradient(circle at 75% 75%, #004225 2px, transparent 2px)',
+                        'zellij-hero': 'linear-gradient(rgba(0,66,37,0.8), rgba(0,66,37,0.8)), radial-gradient(circle at 25% 25%, #D4AF37 1px, transparent 1px), radial-gradient(circle at 75% 75%, #D4AF37 1px, transparent 1px)',
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Poppins', sans-serif; background-color: #001a12; color: #F5F5DC; }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; }
+        .zellij-pattern { background-size: 50px 50px; opacity: 0.1; }
+        .navbar-3d {
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+        .navbar-container {
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            transform: translateZ(0);
+        }
+        .navbar-container:hover {
+            transform: translateY(-8px) rotateX(-8deg) !important;
+        }
+        .navbar-link {
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .navbar-link:hover {
+            transform: translateY(-3px) scale(1.05);
+            text-shadow: 0 4px 8px rgba(212, 175, 55, 0.4);
+        }
+        .book-btn-3d {
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            position: relative;
+            transform: translateZ(20px);
+        }
+        .book-btn-3d:active,
+        .book-btn-3d.pressed {
+            transform: translateY(4px) translateZ(10px) scale(0.98);
+        }
+        .navbar-glass {
+            background: rgba(0, 66, 37, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 6px solid #D4AF37;
+            box-shadow: 
+                0 25px 50px rgba(0, 0, 0, 0.5),
+                0 0 0 1px rgba(255, 255, 255, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+        @media (max-width: 768px) {
+            .navbar-container:hover {
+                transform: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-emerald-dark text-cream min-h-screen overflow-x-hidden">
+
+    <!-- 3D Interactive Navigation -->
+    <nav class="fixed top-0 w-full navbar-glass z-50 px-8 py-6 navbar-3d shadow-2xl" id="navbar">
+        <div class="max-w-7xl mx-auto navbar-container">
+            <div class="flex items-center justify-between">
+                <!-- Logo Left -->
+                <a href="#hero" class="navbar-logo flex items-center gap-3 hover:scale-110 transition-all duration-300 group/logo relative z-20">
+                    <img src="Gemini_Generated_Image_ulf2vfulf2vfulf2.png" alt="Ressay l Hallaq" class="h-12 md:h-14 lg:h-16 w-auto rounded-full ring-2 ring-gold/50 ring-offset-2 ring-offset-emerald-dark hover:ring-gold/80 shadow-2xl hover:shadow-gold/50 hover:-translate-y-1 transition-all duration-300 flex-shrink-0">
+                    <span class="text-2xl md:text-3xl lg:text-4xl font-serif font-black tracking-wide" style="color: #D4AF37; text-shadow: 2px 2px 8px rgba(0,0,0,0.6); font-weight: 800;">Ressay l Hallaq</span>
+                    <span class="block h-0.5 w-0 group-hover/logo:w-20 bg-gradient-to-r from-transparent to-gold mx-auto mt-1 transition-all duration-300"></span>
+                </a>
+                
+                <!-- Desktop Menu Center -->
+                <ul class="hidden md:flex items-center space-x-16 mx-auto">
+                    <li><a href="#services" class="navbar-link text-xl font-semibold text-cream hover:text-gold py-3 px-4 rounded-xl transition-all duration-400">Services</a></li>
+                    <li><a href="#gallery" class="navbar-link text-xl font-semibold text-cream hover:text-gold py-3 px-4 rounded-xl transition-all duration-400">Galerie</a></li>
+                    <li><a href="#contact" class="navbar-link text-xl font-semibold text-cream hover:text-gold py-3 px-4 rounded-xl transition-all duration-400">Booking</a></li>
+                </ul>
+                
+                <!-- Book Now Button Right -->
+                <a href="#contact" class="book-btn-3d hidden lg:inline-flex bg-gradient-to-r from-gold to-yellow-500 text-emerald-dark font-bold text-lg px-10 py-4 rounded-2xl shadow-2xl hover:shadow-gold/50 transform hover:-translate-y-2 transition-all duration-300 relative overflow-hidden md:ml-8">
+                    Book Now
+                    <span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 transform -rotate-6 opacity-0 hover:opacity-100 transition-opacity duration-500"></span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu" class="md:hidden p-2 relative group">
+                    <svg class="w-8 h-8 text-gold group-hover:scale-110 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu-items" class="md:hidden hidden absolute top-full left-0 right-0 bg-emerald-dark/95 backdrop-blur-xl border-t-4 border-gold mx-8 mt-2 rounded-2xl p-6 shadow-2xl mx-4 z-40">
+            <a href="#services" class="block text-xl font-semibold text-cream hover:text-gold py-4 px-6 rounded-xl transition-all navbar-link">Services</a>
+            <a href="#gallery" class="block text-xl font-semibold text-cream hover:text-gold py-4 px-6 rounded-xl transition-all navbar-link">Galerie</a>
+            <a href="#contact" class="block text-xl font-semibold text-cream hover:text-gold py-4 px-6 rounded-xl transition-all navbar-link flex items-center justify-between">
+                Booking
+                <span class="ml-4 px-6 py-3 bg-gradient-to-r from-gold to-yellow-500 text-emerald-dark font-bold rounded-xl book-btn-3d hover:-translate-y-1">Book Now</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-32 pb-40 relative overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1621272276427-7ee135b07d68?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'), var(--tw-gradient-zellij-hero); background-blend-mode: overlay; background-size: cover, 100px; background-position: center;">
+        <div class="absolute inset-0 bg-emerald/70 z-10"></div>
+        <div class="relative z-20 max-w-6xl mx-auto px-6 text-center py-28">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-light md:font-normal mb-8 bg-gradient-to-r from-cream via-white to-gold bg-clip-text text-transparent drop-shadow-2xl">
+                L'Art de Coiffure
+            </h1>
+            <h2 class="text-2xl md:text-4xl font-serif font-light mb-12 opacity-95 max-w-3xl mx-auto leading-tight">
+                Traditionnelle
+            </h2>
+            <p class="text-lg md:text-xl mb-16 opacity-90 max-w-2xl mx-auto leading-relaxed">
+                Découvrez l'excellence marocaine dans chaque coupe. Un sanctuaire de luxe où tradition rencontre modernité.
+            </p>
+            <a href="#contact" class="inline-flex items-center bg-gold text-emerald-dark px-12 py-6 text-xl md:text-2xl font-semibold rounded-full hover:bg-gold/90 transform hover:scale-110 transition-all duration-500 shadow-2xl hover:shadow-gold/50 gap-3 group">
+                Réservez Votre Chaise
+                <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Gallery Section (New) -->
+    <section id="gallery" class="py-32 bg-emerald-dark/30 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl md:text-6xl font-serif font-light mb-6 bg-gradient-to-r from-cream to-gold bg-clip-text text-transparent">Galerie</h2>
+                <p class="text-xl md:text-2xl opacity-80 max-w-3xl mx-auto">Découvrez l'art du Hallaq l-Pacha</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-3xl bg-[rgba(245,245,220,0.1)] backdrop-blur-sm h-96 hover:scale-105 transition-all duration-500 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1578632348134-13ea36e18919?w=800" alt="Royal Shave" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald/80 to-transparent opacity-0 group-hover:opacity-100 transition-all flex items-end p-8">
+                        <h3 class="text-2xl font-serif text-cream drop-shadow-lg">Royal Hammam</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl bg-[rgba(245,245,220,0.1)] backdrop-blur-sm h-96 hover:scale-105 transition-all duration-500 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="Haircut" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald/80 to-transparent opacity-0 group-hover:opacity-100 transition-all flex items-end p-8">
+                        <h3 class="text-2xl font-serif text-cream drop-shadow-lg">Coiffure Royale</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl bg-[rgba(245,245,220,0.1)] backdrop-blur-sm h-96 hover:scale-105 transition-all duration-500 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Beard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emerald/80 to-transparent opacity-0 group-hover:opacity-100 transition-all flex items-end p-8">
+                        <h3 class="text-2xl font-serif text-cream drop-shadow-lg">Barbe Argan</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section: Our Rituals -->
+    <section id="services" class="py-32 bg-emerald-dark relative">
+        <div class="absolute inset-0 bg-zellij z-0 opacity-5"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl md:text-6xl font-serif font-light mb-6 bg-gradient-to-r from-cream to-gold bg-clip-text text-transparent">Nos Rituels</h2>
+                <p class="text-xl md:text-2xl opacity-80 max-w-3xl mx-auto">Rituels ancestraux réinventés pour l'homme d'aujourd'hui.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group bg-[rgba(245,245,220,0.1)] backdrop-blur-sm p-10 md:p-12 rounded-3xl border border-gold/20 hover:border-gold/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-gold/20 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 bg-gold/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-gold/20 transition-all relative z-10">
+                        <svg class="w-10 h-10 text-gold rotate-[-10deg]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 11l7-7 7 7M5 19l7-7 7 7"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-serif font-semibold mb-6 relative z-10">Royal Hammam Shave</h3>
+                    <p class="opacity-90 mb-8 relative z-10 leading-relaxed">Rasage traditionnel au hammam avec serviette chaude, savon noir et rasoir artisanal.</p>
+                    <div class="text-2xl font-bold text-gold relative z-10">150 MAD</div>
+                </div>
+                <div class="group bg-[rgba(245,245,220,0.1)] backdrop-blur-sm p-10 md:p-12 rounded-3xl border border-gold/20 hover:border-gold/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-gold/20 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 bg-gold/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-gold/20 transition-all relative z-10">
+                        <svg class="w-10 h-10 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-serif font-semibold mb-6 relative z-10">Coiffure Traditionnelle</h3>
+                    <p class="opacity-90 mb-8 relative z-10 leading-relaxed">Coupe signature inspirée des palais impériaux, précision absolue.</p>
+                    <div class="text-2xl font-bold text-gold relative z-10">120 MAD</div>
+                </div>
+                <div class="group bg-[rgba(245,245,220,0.1)] backdrop-blur-sm p-10 md:p-12 rounded-3xl border border-gold/20 hover:border-gold/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-gold/20 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="w-20 h-20 bg-gold/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-gold/20 transition-all relative z-10">
+                        <svg class="w-10 h-10 text-gold rotate-[15deg]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-serif font-semibold mb-6 relative z-10">Barbe à l'Argan</h3>
+                    <p class="opacity-90 mb-8 relative z-10 leading-relaxed">Sculpture de barbe avec huile d'argan pure, soins nourrissants marocains.</p>
+                    <div class="text-2xl font-bold text-gold relative z-10">100 MAD</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking System -->
+    <section id="contact" class="py-32 bg-emerald-dark/50 relative">
+        <div class="absolute inset-0 bg-zellij opacity-3"></div>
+        <div class="relative z-10 max-w-4xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl md:text-6xl font-serif font-light mb-6 bg-gradient-to-r from-cream to-gold bg-clip-text text-transparent">Système de Réservation</h2>
+                <p class="text-xl md:text-2xl opacity-80 max-w-2xl mx-auto">Sécurisez votre rituel dès maintenant.</p>
+            </div>
+            <form id="booking-form" class="bg-[rgba(245,245,220,0.15)] backdrop-blur-md p-12 lg:p-16 rounded-3xl border-4 border-gold/30 hover:border-gold/60 transition-all duration-500 max-w-3xl mx-auto space-y-8 shadow-2xl">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-lg font-medium mb-4 text-cream">Nom Complet</label>
+                        <input type="text" id="name" required class="w-full px-6 py-5 bg-emerald-dark/50 border-2 border-gold/40 rounded-2xl focus:border-gold focus:outline-none transition-all text-cream placeholder-cream/60 text-lg">
+                    </div>
+                    <div>
+                        <label class="block text-lg font-medium mb-4 text-cream">Téléphone</label>
+                        <input type="tel" id="phone" required class="w-full px-6 py-5 bg-emerald-dark/50 border-2 border-gold/40 rounded-2xl focus:border-gold focus:outline-none transition-all text-cream placeholder-cream/60 text-lg">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-lg font-medium mb-4 text-cream">Rituelle Choisi</label>
+                    <select id="service" required class="w-full px-6 py-5 bg-emerald-dark/50 border-2 border-gold/40 rounded-2xl focus:border-gold focus:outline-none transition-all text-cream text-lg">
+                        <option value="">Sélectionnez un rituel</option>
+                        <option value="royal-hammam">Royal Hammam Shave - 150 MAD</option>
+                        <option value="coiffure-traditionnelle">Coiffure Traditionnelle - 120 MAD</option>
+                        <option value="barbe-argan">Barbe à l'Argan - 100 MAD</option>
+                    </select>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <label class="block text-lg font-medium mb-4 text-cream">Date Préférée</label>
+                        <input type="date" id="date" required class="w-full px-6 py-5 bg-emerald-dark/50 border-2 border-gold/40 rounded-2xl focus:border-gold focus:outline-none transition-all text-cream text-lg">
+                    </div>
+                    <div>
+                        <label class="block text-lg font-medium mb-4 text-cream">Heure</label>
+                        <select id="time" required class="w-full px-6 py-5 bg-emerald-dark/50 border-2 border-gold/40 rounded-2xl focus:border-gold focus:outline-none transition-all text-cream text-lg">
+                            <option value="">Choisir heure</option>
+                            <option value="10:00">10:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="17:00">17:00</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-gold to-emerald text-white px-8 py-7 text-2xl font-semibold rounded-3xl hover:from-gold/90 hover:to-emerald/90 transform hover:scale-105 transition-all duration-300 shadow-2xl hover:shadow-gold/40 font-medium tracking-wide">
+                    Confirmer Ma Réservation
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald py-16 relative overflow-hidden">
+        <div class="absolute inset-0 bg-zellij opacity-5"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h3 class="text-4xl font-serif font-light bg-gradient-to-r from-cream to-gold bg-clip-text text-transparent mb-4">Hallaq l-Pacha</h3>
+                <p class="opacity-80 text-lg mb-8">L'héritage marocain, l'élégance éternelle.</p>
+            </div>
+            <div class="flex justify-center space-x-8 mb-12">
+                <a href="#" class="w-14 h-14 bg-gold/10 hover:bg-gold/20 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group p-3">
+                    <svg class="w-7 h-7 text-gold group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                </a>
+                <a href="#" class="w-14 h-14 bg-gold/10 hover:bg-gold/20 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group p-3">
+                    <svg class="w-7 h-7 text-gold group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+                </a>
+                <a href="#" class="w-14 h-14 bg-gold/10 hover:bg-gold/20 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group p-3">
+                    <svg class="w-7 h-7 text-gold group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.065 0 1.139-.925 2.065-2.064 2.065zm13.146 12.019c-.313 1.427-1.82 2.445-3.545 2.445-1.862 0-3.28-1.512-3.28-3.398 0-1.822 1.408-3.298 3.301-3.298 1.422 0 2.607.75 3.016 1.664l-1.207.812c-.39-.617-1.17-1.025-1.809-1.025-.992 0-1.798.814-1.798 1.82 0 1.116.838 1.917 1.877 1.917 1.047 0 1.654-.468 1.946-1.155h-.001v-.935H18.2z"/></svg>
+                </a>
+            </div>
+            <div class="border-t border-gold/20 pt-8 opacity-70">
+                <p>&copy; 2024 Ressay l Hallaq. Tous droits réservés. Fierté marocaine.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(anchor.getAttribute('href')).scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Mobile menu
+        document.getElementById('mobile-menu').addEventListener('click', () => {
+            document.getElementById('mobile-menu-items').classList.toggle('hidden');
+        });
+
+        // 3D Navbar scroll and hover effects
+        let ticking = false;
+        function updateNavbar() {
+            const scrolled = window.pageYOffset;
+            const navbar = document.getElementById('navbar');
+            const rate = scrolled * -0.25;
+            navbar.style.transform = `translateY(${rate}px) rotateX(${Math.min(scrolled * 0.002, 5)}deg)`;
+        }
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    updateNavbar();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // Book button press effect
+        document.querySelectorAll('.book-btn-3d').forEach(btn => {
+            btn.addEventListener('mousedown', () => btn.classList.add('pressed'));
+            btn.addEventListener('mouseup', () => btn.classList.remove('pressed'));
+            btn.addEventListener('mouseleave', () => btn.classList.remove('pressed'));
+        });
+
+        // Form submission
+        document.getElementById('booking-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const name = formData.get('name');
+            const phone = formData.get('phone');
+            const service = formData.get('service');
+            const date = formData.get('date');
+            const time = formData.get('time');
+            
+            if (name && phone && service && date && time) {
+                alert(`Merci, ${name}!\nVotre réservation pour ${service.replace('-', ' ')} le ${date} à ${time} est confirmée.\nNous vous contactons au ${phone}.`);
+                e.target.reset();
+            } else {
+                alert('Veuillez remplir tous les champs.');
+            }
+        });
+
+        // Min date today
+        document.getElementById('date').min = new Date().toISOString().split('T')[0];
+
+        // Add scroll effect to nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.backgroundColor = 'rgba(0,38,21,0.98)';
+            } else {
+                nav.style.backgroundColor = 'rgba(0,38,21,0.95)';
+            }
+        });
+    </script>
+
+</body>
+</html>
